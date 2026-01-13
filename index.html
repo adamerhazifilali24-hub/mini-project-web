@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>✅ To-Do List</h1>
+    <p class="subtitle">Ajoute des tâches, marque-les comme terminées, et garde tout sauvegardé.</p>
+
+    <section class="card">
+      <form id="todoForm" class="form">
+        <input id="todoInput" type="text" placeholder="Ex: Réviser GitHub" autocomplete="off" />
+        <button type="submit">Ajouter</button>
+      </form>
+
+      <div class="toolbar">
+        <button id="filterAll" class="active" type="button">Toutes</button>
+        <button id="filterActive" type="button">À faire</button>
+        <button id="filterDone" type="button">Terminées</button>
+        <button id="clearDone" class="danger" type="button">Supprimer terminées</button>
+      </div>
+
+      <ul id="todoList" class="list"></ul>
+
+      <div class="footer">
+        <span id="counter">0 tâche</span>
+        <button id="clearAll" class="danger" type="button">Tout supprimer</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
